@@ -1,0 +1,14 @@
+{
+  "mods": [
+    {
+      "id": "painted_tiles",
+      "name": "Painted Tiles",
+      "version": "1.0.0",
+      "author": "VoxelGame",
+      "description": "Glazed floor and wall tiles in four colours: a brick and a dye make four. The example content mod.",
+      "download": "https://raw.githubusercontent.com/blessthefall666/voxelgame-releases/main/mods/painted_tiles-1.0.0.zip",
+      "sha256": "4037326747c635884cad899d6da4da59d6b0790aeaf2410925da2935a6020fb8",
+      "size": 1530
+    }
+  ]
+}
